@@ -1,0 +1,19 @@
+#!/usr/bin/make -f
+
+# Enable Debian hardening options
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+
+# Prefer Debian's architecture-specific libraries during linking
+export DEB_LDFLAGS_MAINT_APPEND = -L/usr/lib/$(DEB_HOST_MULTIARCH)
+
+%:
+	dh $@ --buildsystem=cmake
+
+override_dh_auto_configure:
+	dh_auto_configure -- \
+		-DCMAKE_INSTALL_PREFIX=/usr \
+		-DCMAKE_INSTALL_LIBDIR=lib/$(DEB_HOST_MULTIARCH) \
+		-DCMAKE_IGNORE_PREFIX_PATH=/usr/local
+
+override_dh_shlibdeps:
+	LD_LIBRARY_PATH=/usr/lib/$(DEB_HOST_MULTIARCH) dh_shlibdeps

@@ -1,0 +1,3 @@
+usr/include/iothconf.h
+usr/lib/*/libiothconf.so
+usr/share/man/man3/*

@@ -1,0 +1,39 @@
+Format: 1.8
+Date: Mon, 23 Nov 2026 10:16:03 +0000
+Source: iothconf
+Binary: iothconf iothconf-dbgsym libiothconf-dev libiothconf0 libiothconf0-dbgsym
+Architecture: amd64
+Version: 0.1.1+git20261004-1
+Distribution: UNRELEASED
+Urgency: medium
+Maintainer: Alessia Angeli <alessia.angeli4@studio.unibo.it>
+Changed-By: Alessia Angeli <alessia.angeli4@studio.unibo.it>
+Description:
+ iothconf   - command-line utility for configuring IoTh network stacks
+ libiothconf-dev - development files for libiothconf
+ libiothconf0 - runtime library for configuring IoTh network stacks
+Changes:
+ iothconf (0.1.1+git20261004-1) UNRELEASED; urgency=medium
+ .
+   * Initial Debian packaging.
+Checksums-Sha1:
+ 2b5e6ee961869cfaf1cc063ff565533e87f08a6c 5452 iothconf-dbgsym_0.1.1+git20261004-1_amd64.deb
+ 71bfa39ca4f366150148dffbcad9868457124e02 6960 iothconf_0.1.1+git20261004-1_amd64.buildinfo
+ ebf371e5865d9af4ee43630197101c71081f459d 4428 iothconf_0.1.1+git20261004-1_amd64.deb
+ 06f0d42eb07cace37d916c115e0bb4e2ac774cba 5132 libiothconf-dev_0.1.1+git20261004-1_amd64.deb
+ 082e48846be9b33b7dcaa3a1d27977f311050057 74100 libiothconf0-dbgsym_0.1.1+git20261004-1_amd64.deb
+ 1141c618bbc7a6644ad34cf9e41cbd4f2d638b85 18568 libiothconf0_0.1.1+git20261004-1_amd64.deb
+Checksums-Sha256:
+ de387960404eac0173bba3b3ac309bb8be61c65e65ead78b47bc49fbf22157e8 5452 iothconf-dbgsym_0.1.1+git20261004-1_amd64.deb
+ a2d9f5213121c9a88416c6a83dc98e80483f0cb0bdebf02becce2dca2b7f6d22 6960 iothconf_0.1.1+git20261004-1_amd64.buildinfo
+ f327004736963cb0f3dc67227addb71e55855a4ca169216bf3b50e845e87ae45 4428 iothconf_0.1.1+git20261004-1_amd64.deb
+ f14814cf0945363feaad01fdc417a1e393ed0ef7976b9330262ac376edfb16bd 5132 libiothconf-dev_0.1.1+git20261004-1_amd64.deb
+ ce6ebd6c10c66af7f01fdc726fbe8c91ff3fd29e7b9c0b2c24b466eaf9f7e2e3 74100 libiothconf0-dbgsym_0.1.1+git20261004-1_amd64.deb
+ d7a512052f11c04a89402b822b39998ceea4452b6b95c49cec91cdd5ab4ebc55 18568 libiothconf0_0.1.1+git20261004-1_amd64.deb
+Files:
+ 055ee61f2b75793e7ddd153572599201 5452 debug optional iothconf-dbgsym_0.1.1+git20261004-1_amd64.deb
+ d7d1a2aab2d6ccc0ef7570ffe696b48a 6960 net optional iothconf_0.1.1+git20261004-1_amd64.buildinfo
+ 92130d608917ee4667fe48358c5beb64 4428 net optional iothconf_0.1.1+git20261004-1_amd64.deb
+ 78f298d132f359b24b703bd9de93550d 5132 libdevel optional libiothconf-dev_0.1.1+git20261004-1_amd64.deb
+ fa4b9973bef10f6145009289d70d122b 74100 debug optional libiothconf0-dbgsym_0.1.1+git20261004-1_amd64.deb
+ 1ad1bb510cf6b546a3a88407be1fdf05 18568 libs optional libiothconf0_0.1.1+git20261004-1_amd64.deb

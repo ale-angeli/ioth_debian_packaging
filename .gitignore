@@ -1,0 +1,8 @@
+/packages/*/build/
+/packages/*/staging/
+/packages/*/obj-*/
+/packages/*/debian/tmp/
+/packages/*/debian/.debhelper/
+/packages/*/debian/files
+/packages/*/debian/*.substvars
+/packages/*/debian/*.debhelper

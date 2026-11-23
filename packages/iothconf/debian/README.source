@@ -1,0 +1,21 @@
+Upstream source provenance
+==========================
+
+Upstream project:
+https://github.com/virtualsquare/iothconf
+
+Imported upstream commit:
+69a4e9d657eb9b4a4db982488d362034ed76a041
+
+Upstream commit date:
+2026-10-04
+
+Upstream version declared by CMake:
+0.1.1
+
+Debian packaging version:
+0.1.1+git20261004-1
+
+The upstream source files were imported from the specified Git
+commit using git archive. No upstream source modifications have
+been made as part of this initial packaging work.

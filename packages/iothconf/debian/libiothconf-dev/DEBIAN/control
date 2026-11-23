@@ -1,0 +1,14 @@
+Package: libiothconf-dev
+Source: iothconf
+Version: 0.1.1+git20261004-1
+Architecture: amd64
+Maintainer: Alessia Angeli <alessia.angeli4@studio.unibo.it>
+Installed-Size: 23
+Depends: libiothconf0 (= 0.1.1+git20261004-1), libioth-dev
+Section: libdevel
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/virtualsquare/iothconf
+Description: development files for libiothconf
+ This package contains the header files and linker files required to
+ develop applications using the libiothconf library.
