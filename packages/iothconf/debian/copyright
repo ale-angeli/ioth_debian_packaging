@@ -1,0 +1,57 @@
+
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: iothconf
+Source: https://github.com/virtualsquare/iothconf
+
+Files: iothconf.c iothconf_data.c iothconf_debug.c iothconf_dhcp.c iothconf_dhcpv6.c iothconf_dns.c iothconf_hash.c iothconf_ip.c iothconf_rd.c
+Copyright: 2021 Renzo Davoli - Virtual Square Team
+License: LGPL-2.1+
+
+Files: iothconf.h iothconf_data.h iothconf_dns.h iothconf_hash.h iothconf_mod.h
+Copyright: Renzo Davoli - Virtual Square Team
+License: LGPL-2.1+
+
+Files: ipconf.c
+Copyright: 2025 Renzo Davoli, University of Bologna
+License: GPL-2+
+
+Files: test/iothconf_test.c
+Copyright: Renzo Davoli - Virtual Square Team
+License: GPL-2+
+
+Files: man/ioth_config.3 man/ioth_newstackc.3 man/ioth_resolvconf.3 man/iothconf.3 man/iothconf.3.md
+Copyright: 2022 VirtualSquare, Project Leader Renzo Davoli
+License: GPL-2+
+
+Files: man/ipconf.1 man/ipconf.1.md
+Copyright: 2025 VirtualSquare, Project Leader Renzo Davoli
+License: GPL-2+
+
+Files: README.md CMakeLists.txt Uninstall.cmake man/CMakeLists.txt man/Makefile test/CMakeLists.txt
+Copyright: Renzo Davoli - Virtual Square Team
+License: GPL-2+
+
+Files: debian/*
+Copyright: 2026 Alessia Angeli
+License: GPL-2+
+Comment: Debian packaging prepared by Alessia Angeli in the context
+ of the VirtualSquare project at the University of Bologna,
+ under the supervision of Prof. Renzo Davoli.
+
+License: LGPL-2.1+
+ This package is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Lesser General Public
+ License version 2.1 or later.
+ .
+ On Debian systems, the complete text of the GNU Lesser General
+ Public License version 2.1 can be found in
+ /usr/share/common-licenses/LGPL-2.1.
+
+License: GPL-2+
+ This package is free software; you can redistribute it and/or
+ modify it under the terms of the GNU General Public License
+ version 2 or later.
+ .
+ On Debian systems, the complete text of the GNU General
+ Public License version 2 can be found in
+ /usr/share/common-licenses/GPL-2.

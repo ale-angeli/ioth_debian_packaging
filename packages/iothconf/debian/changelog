@@ -1,4 +1,4 @@
-iothconf (0.1.1+git20261004-1) UNRELEASED; urgency=medium
+iothconf (0.1.2-1) UNRELEASED; urgency=medium
 
   * Initial Debian packaging.
 

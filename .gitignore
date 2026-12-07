@@ -6,3 +6,22 @@
 /packages/*/debian/files
 /packages/*/debian/*.substvars
 /packages/*/debian/*.debhelper
+
+# Debian packaging build artifacts
+packages/*/debian/debhelper-build-stamp
+packages/*/debian/*.debhelper.log
+packages/*/debian/*/DEBIAN/
+packages/*/debian/*/usr/
+packages/*/debian/*/lib/
+packages/*/debian/*/etc/
+packages/*/debian/*/var/
+
+# CMake build directories
+packages/*/obj-*/
+
+# Generated Debian packages and build metadata
+/packages/*.deb
+/packages/*.buildinfo
+/packages/*.changes
+/packages/*.buildinfo
+/packages/*.changes
