@@ -14,7 +14,7 @@ Upstream version declared by CMake:
 0.1.1
 
 Debian packaging version:
-0.1.1+git20261004-1
+0.1.2-1
 
 The upstream source files were imported from the specified Git
 commit using git archive. No upstream source modifications have
