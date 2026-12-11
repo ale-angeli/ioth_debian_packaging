@@ -23,5 +23,3 @@ packages/*/obj-*/
 /packages/*.deb
 /packages/*.buildinfo
 /packages/*.changes
-/packages/*.buildinfo
-/packages/*.changes
